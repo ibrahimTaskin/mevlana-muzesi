@@ -1,5 +1,7 @@
 # Mevlâna Müzesi · Konya
 
+[Sanal müzeyi gez](https://mevlana-muzesi.netlify.app/) · [Yapım defterini aç](https://mevlana-muzesi.netlify.app/defter/)
+
 Konya’daki Mevlâna Müzesi’nin Three.js ile hazırlanan sanal turu. Avluyu, türbeyi, semahaneyi ve derviş hücrelerini gün içinde, gün batımında veya akşam ışığında gezebilirsiniz.
 
 ## Gezi
