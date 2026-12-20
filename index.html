@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c1b1a">
+<meta name="description" content="Konya Mevlâna Müzesi’nin avlusunu, Yeşil Kubbe’yi ve derviş hücrelerini üç boyutlu keşfedin. Çizimden modele giden süreci yapım defterinde inceleyin.">
+<title>Mevlâna Müzesi · Konya | Sanal Müze</title>
+<link rel="icon" href="/mark.svg">
+<link rel="preload" href="/shots/konya.jpg" as="image">
+</head>
+<body>
+<div id="world"></div>
+<img id="cover" alt="Mevlâna Müzesi üç boyutlu rekonstrüksiyonu" src="/shots/konya.jpg" fetchpriority="high">
+<img id="rayLayer" alt="" hidden>
+<div class="shade"></div>
+<header>
+ <button class="brand" id="home" aria-label="Ana görünüme dön"><img src="/mark.svg" alt="">Sanal Müze</button>
+ <div id="daytime" role="group" aria-label="Günün saati">
+  <button type="button" data-period="day" aria-pressed="true" aria-label="Gün içi" title="Gün içi"><i data-icon="day"></i><span>Gün içi</span></button>
+  <button type="button" data-period="sunset" aria-pressed="false" aria-label="Gün batımı" title="Gün batımı"><i data-icon="dusk"></i><span>Gün batımı</span></button>
+  <button type="button" data-period="night" aria-pressed="false" aria-label="Akşam" title="Akşam"><i data-icon="night"></i><span>Akşam</span></button>
+ </div>
+ <nav>
+  <button id="map" title="Müze planı" aria-label="Müze planı"><i data-icon="map"></i><span>Müze planı</span></button>
+  <button id="about" aria-label="Hakkında"><i data-icon="info"></i><span>Hakkında</span></button>
+  <span class="divider"></span>
+  <button id="sound" title="Ortam sesini aç" aria-label="Ortam sesini aç" aria-pressed="false"><i data-icon="mute"></i></button>
+  <button id="full" title="Tam ekran" aria-label="Tam ekran"><i data-icon="full"></i></button>
+ </nav>
+</header>
+<main>
+ <div class="eyebrow"><i data-icon="pin"></i><span id="location">Karatay, Konya</span></div>
+ <h1 id="headline">Mevlâna<br>Müzesi</h1>
+ <div class="homeActions">
+  <button class="primary" id="start"><i data-icon="compass"></i><span>Tura başla</span><i data-icon="arrow"></i></button>
+  <a class="channelLink" href="https://www.youtube.com/@ibrahimtaskintr" target="_blank" rel="noopener noreferrer" aria-label="YouTube kanalım (yeni sekmede açılır)">
+   <svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="5" fill="#ff0033"/><path d="M9.6 4.8v7.4L16 8.5z" fill="white"/></svg>
+   <span>YouTube<span> kanalım</span></span>
+  </a>
+ </div>
+</main>
+<div class="tourHidden" id="rtxControls" style="display:none" hidden>
+ <button type="button" id="liveRtx" disabled aria-pressed="false" title="RTX desteği kontrol ediliyor"><i></i><span>Canlı RTX</span></button>
+ <button type="button" id="idleRtx" disabled aria-pressed="false" title="RTX desteği kontrol ediliyor"><i></i><span>Durunca RTX</span></button>
+</div>
+<button type="button" class="tourHidden" id="miniMap" aria-label="Konumum ve bakış yönüm. Müze planını aç" title="Müze planını aç"></button>
+<div class="tourHidden" id="tourControls">
+ <button class="circle" id="back" title="Galeriye dön" aria-label="Galeriye dön"><i data-icon="back"></i></button>
+ <button class="current" id="describe"><span id="liveTitle"></span><i data-icon="info"></i></button>
+ <button class="circle" id="help" title="Gezi kontrolleri" aria-label="Gezi kontrolleri">?</button>
+</div>
+<div id="loading" hidden><div class="spinner"></div><span>Model hazırlanıyor</span></div>
+<div id="walk" class="tourHidden">
+ <button class="circle" data-dir="KeyW" aria-label="İleri">↑</button><button class="circle" data-dir="KeyA" aria-label="Sol">←</button><button class="circle" data-dir="KeyS" aria-label="Geri">↓</button><button class="circle" data-dir="KeyD" aria-label="Sağ">→</button>
+</div>
+<footer>
+ <div class="pager">
+  <button id="prev" class="circle" title="Önceki durak" aria-label="Önceki durak"><i data-icon="back"></i></button>
+  <button id="next" class="circle" title="Sonraki durak" aria-label="Sonraki durak"><i data-icon="arrow"></i></button>
+  <span id="index">01</span><div class="progress"><div></div></div><span id="total">19</span>
+ </div>
+ <div id="rail" aria-label="Gezi durakları"></div>
+ <button id="gallery" class="circle" aria-label="Tüm duraklar" title="Tüm duraklar"><i data-icon="grid"></i></button>
+</footer>
+<button id="cellarPass" type="button" hidden></button>
+<div id="toast" hidden role="status"></div>
+<dialog id="sheet">
+ <div class="sheetTop"><span class="eyebrow">SANAL MÜZE &nbsp; / &nbsp; KONYA</span><button id="close" aria-label="Kapat" class="circle"><i data-icon="x"></i></button></div>
+ <section></section>
+</dialog>
+<script type="module" src="/src/app.js"></script>
+</body></html>

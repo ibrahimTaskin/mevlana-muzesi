@@ -1,0 +1,14 @@
+.hcGrid{display:grid;grid-template-columns:minmax(285px,.73fr) 1.27fr;align-items:start;gap:clamp(20px,3vw,48px)}
+.hcGrid p{margin-top:0}
+.hcGrid .muted{margin:21px 0 0;font-size:13px;line-height:1.6}
+.hcMap{width:min(100%,405px);margin:auto;position:relative;border-radius:14px;background:#faf3e6;isolation:isolate;color:#203b35}
+.hcMap svg{display:block;width:100%;height:auto;aspect-ratio:320/495}
+.hcMap button.hcPin{position:absolute;translate:-50% -50%;min-height:0;padding:0;min-width:0;width:9%;aspect-ratio:1;height:auto;background:#184c43;color:#fff5e4;font-size:clamp(12px,1.1vw,15px);font-variant-numeric:tabular-nums;border:1px solid #fff6dd;border-radius:50%;box-shadow:0 2px 3px #41280344;display:grid;place-items:center;line-height:1}
+.hcMap button.hcDoor{background:#895209;font-size:17px}
+.hcMap button:is(:hover,:focus-visible,[aria-current=true]){color:#142821;background:#ffe09e;z-index:1;outline:2px solid #172b20;outline-offset:1px}
+.hcExtras{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 11px}
+.hcExtras button{font-size:13px;border:1px solid #b8996099;border-radius:24px;padding:6px 12px;min-height:36px}
+.hcGrid [aria-current=true]:not(.hcPin),.hcExtras button:hover{color:#f0ce8b;background:#34504b}
+.hcGrid .roomlist button{line-height:1.3;min-height:43px}
+@media(max-width:860px){.hcGrid{grid-template-columns:1fr}.hcGrid .roomlist{grid-template-columns:1fr 1fr}}
+@media(max-width:525px){.hcGrid .roomlist{grid-template-columns:1fr}.hcGrid{gap:16px}.hcMap button.hcPin{width:10.4%}}

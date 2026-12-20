@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yapım defteri · Mevlâna Müzesi</title>
+<link rel="icon" href="/mark.svg"><meta name="theme-color" content="#103b34">
+<link rel="stylesheet" href="./style.css"></head>
+<body>
+<header class="wrap" id="bas">
+<a href="#bas" class="logo"><img src="/mark.svg" alt="" width="43" height="43">Mevlâna Müzesi</a>
+<nav aria-label="Defter"><a href="#bolumler">Bölümler</a><a href="#tarih">Tarihçe</a><a href="#plan">Planlar</a><a href="#model">3B modeller</a><a href="#fotograf">Fotoğraflar</a></nav>
+<a class="visit" href="/#avlu" target="_blank" rel="noopener">Müzeyi gez <span>↗</span></a>
+</header>
+<main class="wrap">
+<section class="cover" aria-label="Kapak">
+<div class="covertext"><div class="kicker">Konya &nbsp; / &nbsp; Sanal müze</div>
+<h1>Yapım defteri</h1>
+<p>Avludan Yeşil Kubbe’nin altına uzanan bir gezi. Mevlâna Müzesi’nin odalarını keşfedin, çizim ve fotoğrafların üç boyutlu modele nasıl dönüştüğünü inceleyin.</p>
+<a href="#bolumler" class="under">İlk sayfaya geç <span>↓</span></a></div>
+<figure class="coverpic"><img id="cover" src="/shots/post.jpg" fetchpriority="high" alt="Post Kubbesi ve avizesi">
+<figcaption><div><small id="num">01 / 04</small><b id="coverTitle" aria-live="polite">Post Kubbesi</b></div><button id="prev" aria-label="Önceki kapak">←</button><button id="next" aria-label="Sonraki kapak">→</button></figcaption></figure>
+</section>
+<section id="bolumler" class="routes"><div class="bar"><h2>Müzenin bölümleri</h2>
+<div class="pills" id="route" aria-label="Bölüm grubu"></div></div>
+<div id="cards"></div></section>
+<section id="tarih" class="story chapter"><div><div class="kicker">Kısa tarihçe</div><h2>Bir dergâhtan müzeye</h2>
+<p>Mevlâna 1273’te babası Bahâeddin Veled’in yanına defnedildi. Ertesi yıl mimar Bedreddin Tebrîzî’nin yaptığı türbenin çevresi, yüzyıllar içinde Mevlevî yaşamının merkezi oldu.</p>
+<p>Semâ için Semahane, eğitim ve yemek hazırlığı için Matbah, dervişlerin kalması için hücreler eklendi. Dergâh 1925’te kapandı. Müze olarak ziyarete açılan yapı topluluğu 1954’te Mevlâna Müzesi adını aldı.</p>
+<small>Kaynaklar &nbsp; <a href="https://islamansiklopedisi.org.tr/mevlana-kulliyesi">TDV İslâm Ansiklopedisi ↗</a> &nbsp; <a href="https://kvmgm.ktb.gov.tr/TR-292568/konya-mevlana-muze-mudurlugu.html">Müze Müdürlüğü ↗</a></small></div>
+<figure><img loading="lazy" src="/shots/kubbe.jpg" alt="Yeşil Kubbe ve çevresindeki kurşun kubbeler"><figcaption>Konya’nın simgesi Kubbe-i Hadrâ <em>3B model</em></figcaption></figure></section>
+<section class="chapter" id="plan"><div class="kicker">01 &nbsp; / &nbsp; Yerleşim</div><div class="bar"><h2>Çizimden mekâna</h2><div class="pills" id="sides"></div></div>
+<p class="intro">İki yükseltilmiş platformda sandukaların yerini plandaki numaralardan takip ettik. Bir sanduka seçin, çizgiyi kaydırarak planı modelin üzerine getirin.</p>
+<div class="spread"><div><figure class="planboard"><svg id="cut" aria-label="Model kesiti ve plan"><image id="render"/><defs><clipPath id="sheetBound"><rect id="sheetLimit" width="960" height="670"/></clipPath></defs><image clip-path="url(#sheetBound)" id="overlay" opacity=".22"/><g id="spots"></g></svg>
+</figure><label class="scale">Model <input type="range" min="0" max="100" value="22" id="blend" aria-label="Planın görünürlüğü"> Plan</label></div>
+<aside><div class="bar"><label for="pick">Sanduka</label><select id="pick"></select></div>
+<svg id="paper" aria-label="Kaynak planında seçili konum"><image id="source"/><rect id="chosen" stroke-width="4"/></svg>
+<p id="desc" aria-live="polite"></p><small id="orient"></small>
+<small><a href="https://mevlanaturbesi.semazen.net/kibabul-aktab-2/" target="_blank" rel="noopener">Kaynak plan · Semazen ↗</a></small>
+</aside></div>
+</section>
+<section class="chapter" id="model"><div class="kicker">02 &nbsp; / &nbsp; Modelleme</div><div class="bar"><h2>Parçaları inceleyin</h2><div class="pills" id="pieces"></div></div>
+<div class="spread"><figure><div class="studio"><canvas id="piece" tabindex="0" aria-label="Döndürülebilir model"></canvas><div id="msg" role="status">Model hazırlanıyor…</div>
+<div class="tools"><button id="closer" aria-label="Yaklaş">+</button><button id="farther" aria-label="Uzaklaş">−</button><button id="reset" aria-label="Açıyı sıfırla">↺</button></div></div>
+<figcaption>Sürükleyerek döndürün. Tekerlekle veya iki parmakla yaklaşın.</figcaption></figure>
+<aside><h3 id="what"></h3><p id="how"></p><div id="version" class="pills"></div><img id="room" loading="lazy" alt=""><a id="see" class="under" target="_blank" rel="noopener">Müzedeki yerine git ↗</a></aside></div></section>
+<section class="chapter" id="fotograf"><div class="kicker">03 &nbsp; / &nbsp; Karşılaştırma</div><div class="bar"><h2>Fotoğraf ve model</h2><div id="pairs" class="pills"></div></div>
+<p id="comment" class="intro" aria-live="polite"></p><div class="pair"><figure><button data-full="photo" aria-label="Kaynak fotoğrafı büyüt"><svg id="photo" role="img" aria-label="Kaynak fotoğraf"><image/></svg></button><figcaption>Kaynak fotoğraf <em>↗</em></figcaption></figure>
+<figure><button data-full="match" aria-label="Modeli büyüt"><img id="match" alt=""></button><figcaption>3B model <em>↗</em></figcaption></figure></div><small id="credit"></small></section>
+<section class="chapter" id="vakit"><div class="kicker">04 &nbsp; / &nbsp; Işık</div><div class="bar"><h2>Günün üç hâli</h2><div id="times" class="pills"></div></div>
+<div class="wide"><img id="sky" loading="lazy" alt="Avlu"><div><h3 id="skytitle"></h3><p id="skynote"></p><a class="under" href="/#avlu" target="_blank" rel="noopener">Sanal turu aç ↗</a></div></div></section>
+<footer><div><b>Mevlâna Müzesi · Konya</b><p>Bağımsız bir mimari yorum. Bazı ölçü ve bezemeler fotoğraflardan yaklaşık olarak modellendi.</p></div><a href="#bas">Başa dön ↑</a></footer>
+</main>
+<dialog id="light"><form method="dialog"><button class="close" aria-label="Kapat">×</button></form><div id="enlarged"></div><div id="caption"></div></dialog>
+<script type="module" src="./book.js"></script></body></html>
